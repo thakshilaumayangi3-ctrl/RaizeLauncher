@@ -46,6 +46,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             domStorageEnabled = true
             mediaPlaybackRequiresUserGesture = false
         }
+        web.setLayerType(View.LAYER_TYPE_HARDWARE, null)
         web.addJavascriptInterface(Bridge(), "Android")
         web.loadUrl("file:///android_asset/index.html")
         tts = TextToSpeech(this, this)
